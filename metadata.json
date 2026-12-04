@@ -1,0 +1,6 @@
+{
+  "name": "Sanea's Sweet 16th Birthday 🎀",
+  "description": "Interactive Kawaii Birthday Surprise for Sanea's 16th Birthday with interactive candles, 3D envelope, Thai typewriter letter, and Web Audio Studio.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
